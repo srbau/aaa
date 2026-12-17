@@ -1,0 +1,8 @@
+{
+  "FFlagDebugGraphicsPreferD3D11": "True",
+  "DFIntNewRunningBaseGravityReductionFactorHundredth": "1500",
+  "DFIntSolidFloorPercentForceApplication": "-1000",
+  "DFIntNonSolidFloorPercentForceApplication": "-5000",
+  "DFIntMaxAltitudePDStickHipHeightPercent": "1",
+  "DFFlagUnstickForceAttackInTenths": "-4"
+}
